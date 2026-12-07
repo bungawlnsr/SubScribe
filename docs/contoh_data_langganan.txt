@@ -1,0 +1,5 @@
+Bulanan|Netflix|STREAMING|120000.0|2026-12-20|true
+Bulanan|Canva|PRODUKTIVITAS|75000.0|2026-12-11|false
+Bulanan|Mobile Legends|GAME|54000.0|2026-12-08|true
+Tahunan|Wi-Fi|INTERNET|500000.0|2027-10-01|true
+Tahunan|Google Drive|CLOUD|269000.0|2027-03-15|true
