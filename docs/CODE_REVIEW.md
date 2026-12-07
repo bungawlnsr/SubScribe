@@ -1,6 +1,6 @@
 # Catatan Code Review dan Debugging – SubScribe
 
-Dokumen ini merangkum hasil pemeriksaan kode (Pertemuan 15) pada versi sebelum dan sesudah refactoring.
+Dokumen ini merangkum hasil pemeriksaan kode pada versi sebelum dan sesudah refactoring.
 
 ## 1. Checklist code review
 | Pemeriksaan | Hasil |
@@ -32,11 +32,10 @@ Dokumen ini merangkum hasil pemeriksaan kode (Pertemuan 15) pada versi sebelum d
 Prinsip Single Responsibility: `SubscribeModel` hanya mengelola data dan aturan bisnis, `PenyimpananFile` hanya baca/tulis file,
 `InputParser` hanya mengubah teks menjadi angka/tanggal, `MainView` hanya menyusun tampilan.
 
-## 4. Panduan sesi debugging (NetBeans)
+## 4. Panduan sesi debugging 
 1. Buka `SubscribeModel.java`, pasang **breakpoint** (klik nomor baris) pada baris `total += langganan.getHarga();` di method `hitungTagihanBulanIni`.
 2. Jalankan dengan *Debug Project* (Ctrl+F5), tambahkan beberapa langganan dengan tanggal jatuh tempo berbeda bulan.
 3. Saat program berhenti, buka panel **Variables** dan amati `langganan`, `jatuhTempo`, `bulanSama`, dan `total`.
 4. Gunakan **Step Over** (F8) untuk melanjutkan baris demi baris dan perhatikan bahwa `total` hanya bertambah ketika `bulanSama` bernilai `true` dan langganan aktif.
 5. Gunakan **Step Into** (F7) pada pemanggilan `hitungBiayaTahunan()` di `hitungTotalTahunan` untuk melihat polymorphism: `LanggananBulanan` mengembalikan harga × 12, `LanggananTahunan` mengembalikan harganya.
-6. Catat hasilnya di bawah ini.
 
