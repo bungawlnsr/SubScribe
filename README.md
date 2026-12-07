@@ -33,7 +33,7 @@ Bulanan|Netflix|STREAMING|120000.0|2026-12-20|true
 Contoh isi file ada di `data_langganan.txt` (root proyek) dan `docs/contoh_data_langganan.txt`. Baris yang rusak dilewati dan dilaporkan ke konsol,
 sehingga satu baris yang salah tidak menghilangkan data lainnya.
 
-## Arsitektur MVC (Pertemuan 14)
+## Arsitektur MVC 
 ```
 src/main/java/com/mycompany/subscribe/
 ├── App.java                      Kelas utama: merakit Model, View, dan Controller
@@ -75,8 +75,6 @@ mewarisi `Langganan`), polymorphism (`hitungBiayaBulanan()` dan `hitungBiayaTahu
 abstract class, interface (`Pengingat`), dan enum.
 
 ## Cara menjalankan
-**Prasyarat:** JDK 17 atau lebih baru (JavaFX 21 membutuhkan JDK 17+) dan Maven (sudah termasuk di Apache NetBeans).
-
 **NetBeans:** buka folder proyek, klik kanan proyek → *Clean and Build*, lalu jalankan `App.java` (*Run File*) atau tombol *Run Project*.
 
 **Terminal:**
